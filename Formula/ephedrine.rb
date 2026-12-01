@@ -1,8 +1,8 @@
 class Ephedrine < Formula
   desc "Keep your Mac awake while Claude Code works, then let it sleep"
   homepage "https://github.com/3xyy/ephedrine"
-  url "https://github.com/3xyy/ephedrine/archive/refs/tags/v1.3.2.tar.gz"
-  sha256 "cb517725b52a541ac4f9c3c9e4a021f5c4c644795aa37034e368ba5b9893dc34"
+  url "https://github.com/3xyy/ephedrine/archive/refs/tags/v1.3.3.tar.gz"
+  sha256 "f77504ed7617f48a4de4d959cb1f595ee2ea03cd891eb9cbc3268a4b124bb5c6"
   license "MIT"
   head "https://github.com/3xyy/ephedrine.git", branch: "main"
 
