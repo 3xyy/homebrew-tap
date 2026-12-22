@@ -1,8 +1,8 @@
 class Ephedrine < Formula
   desc "Keep your Mac awake while coding agents work, then let it sleep"
   homepage "https://github.com/3xyy/ephedrine"
-  url "https://github.com/3xyy/ephedrine/archive/refs/tags/v1.3.6.tar.gz"
-  sha256 "eae3fcd5ec036b473d49acb73d45d618c599cc1ee7ba82ada305813704258eaa"
+  url "https://github.com/3xyy/ephedrine/archive/refs/tags/v1.3.7.tar.gz"
+  sha256 "22f3ec3e781996c0f9bcb8ca4e1bd5ce8bbab4ce9a063f658d9229048b6fd9f8"
   license "MIT"
   head "https://github.com/3xyy/ephedrine.git", branch: "main"
 
